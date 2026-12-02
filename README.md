@@ -3,7 +3,7 @@
 Detects whether a speech clip is real or AI generated, using a Wav2Vec2 model I fine-tuned for binary classification, served through a Flask upload app. Built as our final year project at NUML (team of 3); I owned the ML model and the backend.
 
 ## Demo
-[https://lnkd.in/p/dKSwf9Ge]
+https://lnkd.in/p/dKSwf9Ge
 
 ## Dataset
 - Hugging Face: https://huggingface.co/datasets/idolstranger/audio-fake-real-dataset (built from [NEED: Kaggle source dataset])
