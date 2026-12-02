@@ -6,7 +6,7 @@ Detects whether a speech clip is real or AI generated, using a Wav2Vec2 model I 
 https://lnkd.in/p/dKSwf9Ge
 
 ## Dataset
-- Hugging Face: https://huggingface.co/datasets/idolstranger/audio-fake-real-dataset (built from [NEED: Kaggle source dataset])
+- Hugging Face: https://huggingface.co/datasets/idolstranger/audio-fake-real-dataset (built from Kaggle https://www.kaggle.com/datasets/mohammedabdeldayem/the-fake-or-real-dataset)
 - 50,000 clips, preprocessed to 16 kHz mono, loudness normalized, silence trimmed, 2 second segments
 - Labels: fake (0), real (1)
 - Split: 40,000 train / 5,000 validation / 5,000 test
