@@ -24,7 +24,7 @@ https://lnkd.in/p/dKSwf9Ge
 | Validation accuracy (epoch 2) | 99.88% |
 
 ## Model
-Fine-tuned weights: https://huggingface.co/idolstranger/deepfake_audio_detection (published from my earlier Hugging Face account, idolstranger)
+Fine tuned weights: https://huggingface.co/idolstranger/deepfake_audio_detection (published from my earlier Hugging Face account, idolstranger)
 
 ## Run locally
 pip install -r requirements.txt
