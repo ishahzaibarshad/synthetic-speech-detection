@@ -15,10 +15,9 @@ https://lnkd.in/p/dKSwf9Ge
 - Base model: facebook/wav2vec2-base
 - Audio resampled to 16 kHz with librosa
 - 2 epochs on Google Colab GPU (planned 3, stopped after validation accuracy plateaued)
-- Full code: training notebook
-- Notebook: training/finetune_wav2vec2.ipynb
+- Notebook: [training_finetune_wav2vec2.ipynb](training_finetune_wav2vec2.ipynb)
 
-## Results (held out test set)
+## Results
 | Metric | Value |
 |---|---|
 | Validation accuracy (epoch 2) | 99.88% |
@@ -27,10 +26,12 @@ https://lnkd.in/p/dKSwf9Ge
 Fine tuned weights: https://huggingface.co/idolstranger/deepfake_audio_detection (published from my earlier Hugging Face account, idolstranger)
 
 ## Run locally
+```bash
 pip install -r requirements.txt
 python app.py
+```
 
 Then open http://127.0.0.1:5000 and upload a .wav file.
 
 ## Limitations
-Trained and tested on one data source, so results are in-distribution. Accuracy can drop on new TTS voices, noisy audio or other languages. Not for fraud or security decisions.
+Trained and validated on one data source, so results are in-distribution. Accuracy can drop on new TTS voices, noisy audio or other languages. Not for fraud or security decisions.
